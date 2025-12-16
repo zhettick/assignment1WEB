@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <title>Main Page</title>
+    <style>
+        body {
+            text-align: center;
+            background-color: #fcfff6;
+            font-size: 30px;
+
+        }
+
+        #form-container {
+            background-color: #c8d8a7;
+            max-width: 700px;
+            border-radius: 10px;
+            margin: auto;
+            padding: 20px 10px 20px 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        h1 {
+            color: #152a01cc;
+        }
+
+        .field {
+            padding: 10px;
+        }
+
+        input {
+            width: 75%;
+            margin: 5px auto;
+            padding: 8px;
+            color: #232e18c4;
+            border: 1px solid #232e18c4;
+            border-radius: 4px;
+            font-size: 17px;
+        }
+
+        button {
+            background-color: #556b2f;
+            color: #fcfff6;
+            border-radius: 7px;
+            max-width: 300px;
+            width: 100%;
+            padding: 5px;
+            margin: 15px 10px 5px 10px;
+            cursor: pointer;
+            font-size: 25px;
+            border: 1px solid #232e18c4;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+    </style>
+</head>
+
+<body>
+    <h1>Welcome to the BMI calculator!</h1>
+
+    <div id="form-container">
+        <form action="/calculate-bmi" method="POST">
+            <div class="field">
+                <label for="height" class="">Height:</label>
+                <input type="number" name="height" placeholder="170">
+            </div>
+
+            <div class="field">
+                <label for="weight">Weight:</label>
+                <input type="number" name="weight" placeholder="55">
+            </div>
+
+            <button type="submit">Calculate!</button>
+        </form>
+    </div>
+</body>
+
+</html>
